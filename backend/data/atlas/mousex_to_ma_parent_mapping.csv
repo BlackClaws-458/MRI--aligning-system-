@@ -1,0 +1,63 @@
+source_label_id,source_name,parent_ma_id,parent_ma_name,include,notes
+1,GM_Frontal_pole,14,Cortex,yes,Cortical subdivision derived from MouseX/Allen
+2,GM_Somatomotor,14,Cortex,yes,Cortical subdivision derived from MouseX/Allen
+3,GM_Somatosensory,14,Cortex,yes,Cortical subdivision derived from MouseX/Allen
+4,GM_Gust_area,14,Cortex,yes,Cortical subdivision derived from MouseX/Allen
+5,GM_Visc_area,14,Cortex,yes,Cortical subdivision derived from MouseX/Allen
+6,GM_Aud_area,14,Cortex,yes,Cortical subdivision derived from MouseX/Allen
+7,GM_Visual_area,14,Cortex,yes,Cortical subdivision derived from MouseX/Allen
+8,GM_Cingulate,14,Cortex,yes,Cortical subdivision derived from MouseX/Allen
+9,GM_Pre_infralimb,14,Cortex,yes,Cortical subdivision derived from MouseX/Allen
+10,GM_Orbital,14,Cortex,yes,Cortical subdivision derived from MouseX/Allen
+11,GM_Agr_insula,14,Cortex,yes,Cortical subdivision derived from MouseX/Allen
+12,GM_Retrospenial,14,Cortex,yes,Cortical subdivision derived from MouseX/Allen
+13,GM_Parietal_ass,14,Cortex,yes,Cortical subdivision derived from MouseX/Allen
+14,GM_Temp_ass,14,Cortex,yes,Cortical subdivision derived from MouseX/Allen
+15,GM_Per_ectorh,14,Cortex,yes,Cortical subdivision derived from MouseX/Allen
+16,GM_Olf_bulb,16,Olfactory Bulb,yes,Direct parent match
+17,GM_Olf_ctx,14,Cortex,yes,Ma/NITRC has no separate olfactory cortex parent; clipped to cortex
+18,GM_CA1,1,Hippocampus,yes,Hippocampal subdivision
+19,GM_CA2_CA3,1,Hippocampus,yes,Hippocampal subdivision
+20,GM_DG,1,Hippocampus,yes,Hippocampal subdivision
+21,GM_Entorh,1,Hippocampus,yes,Hippocampal formation subdivision; clipped to Ma hippocampus
+22,GM_ParaSub,1,Hippocampus,yes,Hippocampal formation subdivision
+23,GM_PosSub,1,Hippocampus,yes,Hippocampal formation subdivision
+24,GM_PreSub,1,Hippocampus,yes,Hippocampal formation subdivision
+25,GM_Subiculum,1,Hippocampus,yes,Hippocampal subdivision
+26,GM_Hipp_amyg,,,no,Ambiguous between hippocampus and amygdala in Ma/NITRC parents
+27,GM_Claustrum,,,no,No precise Ma/NITRC parent label
+28,GM_Endopirif,,,no,No precise Ma/NITRC parent label
+29,GM_Amyg_n,15,Amygdala,yes,Direct parent match
+30,GM_StriatumDorsal,3,Caudate,yes,Ma/NITRC caudate used as striatal parent
+31,GM_StriatumVentral,3,Caudate,yes,Ma/NITRC caudate used as striatal parent
+32,GM_StriatumV.Olf,3,Caudate,yes,Lower-confidence striatal subdivision; clipped to Ma caudate
+33,GM_Lat_Sept,19,Basal forebrain septum,yes,Septal subdivision
+34,GM_Str_amyg,15,Amygdala,yes,Lower-confidence amygdala-related subdivision; clipped to Ma amygdala
+35,GM_Pall,5,Globus pallidus,yes,Direct parent match
+36,GM_Th_SMctx,7,Thalamus,yes,Thalamic subdivision
+37,GM_Th_ass_ctx,7,Thalamus,yes,Thalamic subdivision
+38,GM_Hypth,11,Hypo-Thalamus,yes,Direct parent match
+39,GM_Midbrain_S,,,no,MouseX sensory midbrain spans multiple Ma/NITRC midbrain labels
+40,GM_Midbrain_M,18,Rest of midbrain,yes,Derived midbrain subdivision clipped to Ma rest-of-midbrain
+41,GM_Midbrain_Beh,18,Rest of midbrain,yes,Derived midbrain subdivision clipped to Ma rest-of-midbrain
+42,GM_Pons,17,Brain Stem,yes,Brainstem subdivision
+43,GM_Medulla,17,Brain Stem,yes,Brainstem subdivision
+44,GM_Cerebellum,8,Cerebellum,yes,Direct parent match
+45,WM_Olf_tract,,,no,No precise Ma/NITRC parent label
+46,WM_AntComm,4,Anterior commissure,yes,Direct parent match
+47,WM_Opt_nerve,,,no,No precise Ma/NITRC parent label
+48,WM_PostComm,,,no,No precise Ma/NITRC parent label
+49,WM_Cranial_nv,,,no,No precise Ma/NITRC parent label
+50,WM_Cerebellum_rel,8,Cerebellum,yes,Cerebellar white-matter-related label clipped to Ma cerebellum
+51,WM_Supracallosal,2,Corpus callosum and external capsule,yes,White matter subdivision
+52,WM_CCgenu,2,Corpus callosum and external capsule,yes,Corpus callosum subdivision
+53,WM_CCbody,2,Corpus callosum and external capsule,yes,Corpus callosum subdivision
+54,WM_CCsplenium,2,Corpus callosum and external capsule,yes,Corpus callosum subdivision
+55,WM_Corticospinal,6,Internal capsule,yes,Lower-confidence tract mapping; clipped to Ma internal capsule
+56,WM_Thl_related,7,Thalamus,yes,Thalamus-related tract clipped to Ma thalamus
+57,WM_Extrapyr,,,no,No precise Ma/NITRC parent label
+58,WM_MedForebrain,19,Basal forebrain septum,yes,Medial forebrain tract clipped to Ma basal forebrain/septum
+59,WM_Cingulum,2,Corpus callosum and external capsule,yes,White matter subdivision clipped to Ma callosal/external capsule label
+60,WM_Fornix,20,Fimbria,yes,Fornix/fimbria-related tract
+61,WM_Fasc_retroflexus,,,no,No precise Ma/NITRC parent label
+62,Ventricular_syst,10,Ventricles,yes,Direct parent match

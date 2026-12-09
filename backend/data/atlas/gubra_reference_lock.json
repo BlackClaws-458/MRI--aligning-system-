@@ -1,0 +1,45 @@
+{
+  "lock_format_version": 1,
+  "reference_id": "perens_stereotaxic_mri_mouse_25um@3.0-working-100um",
+  "atlas_name": "perens_stereotaxic_mri_mouse_25um",
+  "atlas_version": "3.0",
+  "atlas_orientation": "asr",
+  "citation": "Perens et al. 2023, https://doi.org/10.1007/s12021-023-09623-9",
+  "source_resolution_um": [25.0, 25.0, 25.0],
+  "working_resolution_um": [100.0, 100.0, 100.0],
+  "shape": [154, 74, 114],
+  "expected_region_count": 840,
+  "minimum_annotation_label_count": 600,
+  "files": {
+    "source_manifest": {
+      "path": "data/brainglobe-atlasapi/atlases/perens_stereotaxic_mri_mouse_25um/3_0/manifest.json",
+      "sha256": "d6280a362011e32c1ee4eabf8d3025fccb417cd71fbd69c3ee014ed3ef2ee491",
+      "bytes": 1990
+    },
+    "harmonized_manifest": {
+      "path": "harmonized_atlases/perens_stereotaxic_mri_mouse_25um_100um/manifest.json",
+      "sha256": "326c5f14491163817dde10a2b76631058c0e42c0c4d8988072f44be5fd32a07d",
+      "bytes": 470
+    },
+    "reference": {
+      "path": "harmonized_atlases/perens_stereotaxic_mri_mouse_25um_100um/reference.npy",
+      "sha256": "9f69921284abf137af05b0af93d7c6dd3fac6afea7aaed7edd29df106f77ae34",
+      "bytes": 5196704
+    },
+    "annotation": {
+      "path": "harmonized_atlases/perens_stereotaxic_mri_mouse_25um_100um/annotation.npy",
+      "sha256": "cd8bdd86defc4dcd247e9556ff5a6e35454738d7574b4a907f80e568d5f1bf17",
+      "bytes": 5196704
+    },
+    "hemispheres": {
+      "path": "harmonized_atlases/perens_stereotaxic_mri_mouse_25um_100um/hemispheres.npy",
+      "sha256": "c5b6e7b29076d09ff2741fe038e410495e5cf6d5c6c731352fded43cc7e7f5e0",
+      "bytes": 1299272
+    },
+    "terminology": {
+      "path": "data/brainglobe-atlasapi/terminologies/perens_stereotaxic_mri_mouse-terminology/3_0/terminology.csv",
+      "sha256": "76a26d73a83ebacdb5c81483f288948b5076e29b4bb3c4d70f2f0c2d07d4a0f9",
+      "bytes": 81517
+    }
+  }
+}

@@ -1,0 +1,48 @@
+region_id,name,acronym,parent,color
+0,Background,,,
+1,Hippocampus,,,
+2,Corpus callosum and external capsule,,,
+3,Caudate,,,
+4,Anterior commissure,,,
+5,Globus pallidus,,,
+6,Internal capsule,,,
+7,Thalamus,,,
+8,Cerebellum,,,
+9,Superior Colliculi,,,
+10,Ventricles,,,
+11,Hypo-Thalamus,,,
+12,Inferior Colliculus,,,
+13,Central gray matter,,,
+14,Cortex,,,
+15,Amygdala,,,
+16,Olfactory Bulb,,,
+17,Brain Stem,,,
+18,Rest of midbrain,,,
+19,Basal forebrain septum,,,
+20,Fimbria,,,
+1002,MouseX/Allen derived GM_Somatomotor,MX2,Cortex,#224eca
+1003,MouseX/Allen derived GM_Somatosensory,MX3,Cortex,#59c87b
+1004,MouseX/Allen derived GM_Gust_area,MX4,Cortex,#91422c
+1005,MouseX/Allen derived GM_Visc_area,MX5,Cortex,#c8bbdd
+1006,MouseX/Allen derived GM_Aud_area,MX6,Cortex,#00358e
+1009,MouseX/Allen derived GM_Pre_infralimb,MX9,Cortex,#a6a2a1
+1010,MouseX/Allen derived GM_Orbital,MX10,Cortex,#de1c52
+1011,MouseX/Allen derived GM_Agr_insula,MX11,Cortex,#159603
+1014,MouseX/Allen derived GM_Temp_ass,MX14,Cortex,#bc0316
+1015,MouseX/Allen derived GM_Per_ectorh,MX15,Cortex,#f37cc7
+1016,MouseX/Allen derived GM_Olf_bulb,MX16,Olfactory Bulb,#2af678
+1017,MouseX/Allen derived GM_Olf_ctx,MX17,Cortex,#627029
+1018,MouseX/Allen derived GM_CA1,MX18,Hippocampus,#99e9da
+1019,MouseX/Allen derived GM_CA2_CA3,MX19,Hippocampus,#d1638b
+1020,MouseX/Allen derived GM_DG,MX20,Hippocampus,#08dd3c
+1022,MouseX/Allen derived GM_ParaSub,MX22,Hippocampus,#77d09e
+1024,MouseX/Allen derived GM_PreSub,MX24,Hippocampus,#e6c400
+1025,MouseX/Allen derived GM_Subiculum,MX25,Hippocampus,#1e3db1
+1030,MouseX/Allen derived GM_StriatumDorsal,MX30,Caudate,#339e26
+1033,MouseX/Allen derived GM_Lat_Sept,MX33,Basal forebrain septum,#da0b39
+1036,MouseX/Allen derived GM_Th_SMctx,MX36,Thalamus,#80784c
+1037,MouseX/Allen derived GM_Th_ass_ctx,MX37,Thalamus,#b7f1fd
+1040,MouseX/Allen derived GM_Midbrain_M,MX40,Rest of midbrain,#5e5f10
+1041,MouseX/Allen derived GM_Midbrain_Beh,MX41,Rest of midbrain,#95d8c1
+1044,MouseX/Allen derived GM_Cerebellum,MX44,Cerebellum,#3c45d4
+1050,MouseX/Allen derived WM_Cerebellum_rel,MX50,Cerebellum,#891ffa

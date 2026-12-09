@@ -1,0 +1,48 @@
+# Python and JavaScript environments / generated build files
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Credentials and machine-specific settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.agents/
+.codex/
+.aws/
+
+# MRI data, atlas downloads, local accounts, outputs, and experiments
+backend/storage/
+backend/data/incoming/
+references/
+backend/tmp/
+backend/output/
+tmp/
+*.sqlite
+*.sqlite3
+*.db
+*.nii
+*.nii.gz
+*.npy
+*.npz
+*.mnc
+*.mnc.gz
+*.tif
+*.tiff
+*.zip
+*.log
+
+# Generated atlas transforms and unreviewed legacy documents
+backend/data/atlas/ma_xe2_extended_mousex/transforms/
+/ER_Diagram_*.pdf
+/final_er_sqlite_schema.sql
+

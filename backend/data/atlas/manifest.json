@@ -1,0 +1,111 @@
+{
+  "atlas": "Dorr / MIC C57BL/6J adult mouse MRI atlas",
+  "source_format": "MINC2",
+  "output_format": "NIfTI-1",
+  "conversion": {
+    "library": "NiBabel",
+    "library_version": "5.4.2",
+    "intensity_dtype": "float32",
+    "label_dtype": "uint8",
+    "interpolation": "none",
+    "qform_code": 2,
+    "sform_code": 2
+  },
+  "source_sha512": {
+    "Dorr_2008_average.mnc": "06d13b9f77b43bbebd6c86bbc1cccedfb166709df857c85edf22c2b80c8a3c8cb16129cad1b5088d73ec155248c8545c10036c25f9af41960a0139654169258a",
+    "Dorr_2008_labels.mnc": "197871544af167c61d7fabc79af7b6eff3da71ed1f0694e99d9a0d6397f0663f82760aff1f7859c77b5ed4a6e297d4a53c2c7c384ae68fd2c0698935ca99ee1a",
+    "Dorr_2008_mapping_of_labels.csv": "103d12f03030b76ccd92178eb789d07a1fa14ed5ce11adbd24cd47b1ce45e393572e8e0e7fb77c5e85c28a966f70d94cd805cd37a2a19e2d49255d40b0a1f349"
+  },
+  "reference": {
+    "shape": [
+      282,
+      548,
+      420
+    ],
+    "spacing_mm": [
+      0.029999999329447746,
+      0.029999999329447746,
+      0.029999999329447746
+    ],
+    "orientation": [
+      "S",
+      "A",
+      "R"
+    ],
+    "affine": [
+      [
+        0.0,
+        0.0,
+        0.029999999329447746,
+        -6.269999980926514
+      ],
+      [
+        0.0,
+        0.029999999329447746,
+        0.0,
+        -8.1899995803833
+      ],
+      [
+        0.029999999329447746,
+        0.0,
+        0.0,
+        -4.199999809265137
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "dtype": "float32"
+  },
+  "labels": {
+    "shape": [
+      282,
+      548,
+      420
+    ],
+    "spacing_mm": [
+      0.029999999329447746,
+      0.029999999329447746,
+      0.029999999329447746
+    ],
+    "orientation": [
+      "S",
+      "A",
+      "R"
+    ],
+    "affine": [
+      [
+        0.0,
+        0.0,
+        0.029999999329447746,
+        -6.269999980926514
+      ],
+      [
+        0.0,
+        0.029999999329447746,
+        0.0,
+        -8.1899995803833
+      ],
+      [
+        0.029999999329447746,
+        0.0,
+        0.0,
+        -4.199999809265137
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "dtype": "uint8",
+    "unique_label_count": 115,
+    "minimum_label": 0,
+    "maximum_label": 250
+  },
+  "region_count_including_background": 115
+}

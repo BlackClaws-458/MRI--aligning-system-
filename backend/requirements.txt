@@ -1,0 +1,15 @@
+fastapi>=0.115,<1
+uvicorn[standard]>=0.34,<1
+python-multipart>=0.0.20,<1
+pydantic>=2.10,<3
+nibabel>=5.3,<6
+scipy>=1.15,<2
+matplotlib>=3.10,<4
+h5py>=3.12,<4
+SimpleITK>=2.4,<3
+antspyx>=0.6,<1
+
+# Test dependencies
+httpx>=0.28,<1
+pytest>=9,<10
+pytest-asyncio>=1.4,<2
