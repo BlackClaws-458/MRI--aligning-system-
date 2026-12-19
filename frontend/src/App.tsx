@@ -454,7 +454,7 @@ function AuthScreen({ onAuthenticated }: { onAuthenticated: (user: UserRecord) =
       </div>
 
       <section className="auth-copy">
-        <p className="eyebrow">Ma/NITRC Xe2 Extended Atlas</p>
+        <p className="eyebrow">Perens/Gubra MRI Mouse Atlas</p>
         <h1>Mouse MRI Atlas Explorer</h1>
         <p>Scientific mouse MRI registration</p>
         <p>T2-weighted atlas labeling with confidence-aware review</p>
@@ -682,10 +682,12 @@ function Workspace({ user, onSignOut }: { user: UserRecord; onSignOut: () => voi
   }, []);
 
   const refreshCaseSummaries = useCallback(async () => {
-    const payload = await apiJson<{ items: CaseSummary[] }>("/api/v1/cases?limit=100");
+    const payload = await apiJson<{ items: CaseSummary[] }>(
+      `/api/v1/cases?user_id=${encodeURIComponent(user.user_id)}&limit=100`,
+    );
     setCaseSummaries(payload.items);
     return payload.items;
-  }, []);
+  }, [user.user_id]);
 
   const loadViewerSlice = useCallback(
     async (caseId: string, nextPlane: Plane, nextSlice: number) => {

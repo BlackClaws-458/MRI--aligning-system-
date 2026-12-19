@@ -145,8 +145,9 @@ def test_list_cases_filters_by_user_and_hides_paths(tmp_path: Path) -> None:
     cases = engine.list_cases(user_id=user["user_id"])
 
     case_ids = {case["case_id"] for case in cases}
-    assert case_ids == {"case-a", "legacy-case"}
+    assert case_ids == {"case-a"}
     assert "case-b" not in case_ids
+    assert "legacy-case" not in case_ids
     assert all("uploaded_file_path" not in case for case in cases)
     assert all(case["artifacts"]["preprocessed_mri"] is False for case in cases)
 

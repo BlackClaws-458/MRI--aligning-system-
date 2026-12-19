@@ -29,10 +29,16 @@ def make_settings(tmp_path: Path) -> Settings:
     )
 
 
-def create_case(services: ApplicationServices, *, status: str = "Validated") -> None:
+def create_case(
+    services: ApplicationServices,
+    *,
+    status: str = "Validated",
+    user_id: str | None = None,
+) -> None:
     with services.repository() as repository:
         repository.create_uploaded_case(
             case_id="case123",
+            user_id=user_id,
             original_filename="mouse.nii.gz",
             stored_file_path="C:/private/storage/mouse.nii.gz",
             brain_mask_filename="mask.nii.gz",
@@ -127,11 +133,19 @@ def test_case_response_does_not_expose_server_file_paths(tmp_path: Path) -> None
 def test_case_list_returns_previous_cases_without_file_paths(tmp_path: Path) -> None:
     settings = make_settings(tmp_path)
     services = ApplicationServices(settings)
-    create_case(services)
+    with services.repository() as repository:
+        user = repository.create_user_account(
+            name="Case Owner",
+            email="case-owner@example.com",
+            password="strong-password",
+        )
+    create_case(services, user_id=user["user_id"])
 
     with TestClient(create_app(settings=settings, services=services)) as client:
-        response = client.get("/api/v1/cases")
+        missing_scope_response = client.get("/api/v1/cases")
+        response = client.get(f"/api/v1/cases?user_id={user['user_id']}")
 
+    assert missing_scope_response.status_code == 422
     assert response.status_code == 200
     payload = response.json()
     assert payload["items"][0]["case_id"] == "case123"

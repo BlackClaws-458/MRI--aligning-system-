@@ -441,7 +441,7 @@ def create_app(
 
     @application.get(f"{API_PREFIX}/cases", tags=["cases"])
     def list_cases(
-        user_id: str | None = Query(None),
+        user_id: str = Query(..., min_length=1),
         limit: int = Query(100, ge=1, le=200),
     ) -> dict[str, Any]:
         with active_services.repository() as repository:

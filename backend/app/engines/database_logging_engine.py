@@ -1610,25 +1610,22 @@ class DatabaseLoggingEngine:
             "registration_runs": self.list_registration_runs(case_id=clean_case_id),
         }
 
-    def list_cases(self, *, user_id: str | None = None, limit: int = 100) -> list[dict[str, Any]]:
-        clean_user_id = self._optional_text(user_id)
+    def list_cases(self, *, user_id: str, limit: int = 100) -> list[dict[str, Any]]:
+        clean_user_id = self._required_text(user_id, "user_id")
         clean_limit = max(1, min(int(limit), 200))
-        where_clause = "WHERE c.user_id = ? OR c.user_id IS NULL" if clean_user_id is not None else ""
-        parameters: tuple[Any, ...]
-        parameters = (clean_user_id, clean_limit) if clean_user_id is not None else (clean_limit,)
         rows = self._connect().execute(
-            f"""
+            """
             SELECT c.case_id, c.case_name, c.original_filename, c.uploaded_at_utc,
                    c.status, c.created_at_utc, c.updated_at_utc,
                    r.preprocessed_mri_path, r.registered_mri_path, r.transformed_labels_path,
                    r.export_paths_json
             FROM cases c
             LEFT JOIN case_results r ON c.case_id = r.case_id
-            {where_clause}
+            WHERE c.user_id = ?
             ORDER BY c.updated_at_utc DESC, c.uploaded_at_utc DESC
             LIMIT ?
             """,
-            parameters,
+            (clean_user_id, clean_limit),
         ).fetchall()
 
         return [
