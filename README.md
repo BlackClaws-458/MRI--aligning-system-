@@ -18,6 +18,9 @@ results.
 - MRI/mask compatibility checks for geometry, spacing, orientation, and signal.
 - Acquisition harmonization with explicit limitations for thick or anisotropic
   voxels; resampling is not treated as recovered anatomical detail.
+- An experimental mask-based model that ranks the 24 proper axis-aligned
+  orientations, presents the best five as a shortlist, and keeps all 24
+  available for manual review.
 - User confirmation of orientation and review of initial affine candidates.
 - A locked Perens/Gubra MRI reference, accessed through the BrainGlobe ecosystem.
 - BrainReg/NiftyReg deformable registration continued from the approved affine.
@@ -59,6 +62,25 @@ One registration run owns its candidates, initial-alignment review, QC, artifact
 and region results. Retrying creates a separate run. Input NIfTI arrays and
 generated volumes remain files rather than database blobs.
 
+## Experimental orientation ranker
+
+The orientation ranker is a deliberately narrow model. It receives a validated
+three-dimensional brain mask and voxel spacing, extracts normalized shape and
+distance features, and ranks the 24 proper rotations. Reflections are excluded.
+The model only shortlists candidates: it cannot approve an orientation, replace
+the masked Gubra affine check, or release atlas labels. The user must confirm an
+orientation before deformable registration can continue.
+
+- [Model implementation](backend/app/engines/orientation_ranking_model.py)
+- [Baseline training and evaluation](backend/tools/train_orientation_ranking_model.py)
+- [Mixed-resolution grouped training](backend/tools/train_mixed_orientation_ranking_model.py)
+- [Model tests](backend/tests/test_orientation_ranking_model.py)
+- [Validation reports and safeguards](backend/data/orientation_model/README.md)
+
+Generated `.npz` weights and all training images are intentionally excluded from
+version control. The reports retain the model checksum, evaluation design,
+metrics, and limitations without publishing source MRI data.
+
 ## Repository layout
 
 ```text
@@ -66,6 +88,7 @@ backend/app/          API, workflow services, and scientific engines
 backend/tests/        Unit and API tests using synthetic inputs and test doubles
 backend/tools/        Research, benchmark, and reference-preparation commands
 backend/data/atlas/   Small provenance manifests and terminology/mapping tables
+backend/data/orientation_model/  Orientation-model reports and safeguards
 frontend/src/        Application and NiiVue integration
 frontend/public/     Application artwork
 docs/                Database ER diagram
